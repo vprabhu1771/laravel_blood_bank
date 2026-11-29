@@ -46,7 +46,7 @@ class UserForm
                     Toggle::make('is_donor')
                         ->default(false)
                         // ->disabled(fn (callable $get) => ! in_array('Donor', $get('roles') ?? []))
-                        ->disabled(fn (callable $get) => ! in_array(3, $get('roles') ?? []))
+                        // ->disabled(fn (callable $get) => ! in_array(3, $get('roles') ?? []))
                         ->reactive(),
                         // ->required(),
                     TextInput::make('blood_group')
